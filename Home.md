@@ -1,6 +1,6 @@
 # MRM Quick Start Guide
 - [MRM SDK Overview](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-Quick-Start-Guide#mrm-sdk-overview)
-- [MRM SDK Architecture](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-IVCP-User-Manual#mrm-sdk-architecture)
+- [MRM SDK Architecture](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-Quick-Start-Guide#mrm-sdk-architecture)
 - API Reference
     - [MRM IVCP User Manual](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-IVCP-User-Manual)
     - [MRM VCIL User Manual](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-VCIL-User-Manual)
