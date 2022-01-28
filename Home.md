@@ -6,8 +6,8 @@
     - [MRM VCIL User Manual](https://github.com/AIM-Android/MrmSdk/blob/main/doc/MRM-VCIL-User-Manual.md)
 
 # Communication
-- [FAQ](https://github.com/AIM-Android/MrmSdkSample/wiki/FAQ) page is a good place to see whether your question is already asked.
-- [Submit An Issue](https://github.com/AIM-Android/MrmSdkSample/issues/new) if you found a bug or have a feature request.
+- [FAQ](https://github.com/AIM-Android/MrmSdk/wiki/FAQ) page is a good place to see whether your question is already asked.
+- [Submit An Issue](https://github.com/AIM-Android/MrmSdk/issues/new) if you found a bug or have a feature request.
 
 # Information
-- [Change Log](https://github.com/AIM-Android/MrmSdkSample/blob/main/CHANGELOG.md)
+- [Change Log](https://github.com/AIM-Android/MrmSdk/blob/main/CHANGELOG.md)
