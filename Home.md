@@ -1,9 +1,9 @@
 # MRM Quick Start Guide
-- [MRM SDK Overview](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-Quick-Start-Guide#mrm-sdk-overview)
-- [MRM SDK Architecture](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-Quick-Start-Guide#mrm-sdk-architecture)
+- [Overview](https://github.com/AIM-Android/MrmSdk/blob/main/doc/MRM-Quick-Start-Guide.md#mrm-sdk-overview)
+- [Architecture](https://github.com/AIM-Android/MrmSdk/blob/main/doc/MRM-Quick-Start-Guide.md#mrm-sdk-architecture)
 - API Reference
-    - [MRM IVCP User Manual](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-IVCP-User-Manual)
-    - [MRM VCIL User Manual](https://github.com/AIM-Android/MrmSdkSample/wiki/MRM-VCIL-User-Manual)
+    - [MRM IVCP User Manual](https://github.com/AIM-Android/MrmSdk/blob/main/doc/MRM-IVCP-User-Manual.md)
+    - [MRM VCIL User Manual](https://github.com/AIM-Android/MrmSdk/blob/main/doc/MRM-VCIL-User-Manual.md)
 
 # Communication
 - [FAQ](https://github.com/AIM-Android/MrmSdkSample/wiki/FAQ) page is a good place to see whether your question is already asked.
